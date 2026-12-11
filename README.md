@@ -2,6 +2,9 @@
 
 Static bilingual portfolio for **Miguel Angel Yucra Paredez** (Full-stack developer).
 
+- **Live site (EN):** https://maypdev.github.io/devmy-portfolio/
+- **Live site (ES):** https://maypdev.github.io/devmy-portfolio/es/
+
 ## Languages and navigation
 
 - **English (default):** `index.html` and `proyectos/index.html`
